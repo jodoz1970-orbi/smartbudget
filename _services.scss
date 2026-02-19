@@ -1,0 +1,41 @@
+// ============================================
+// SERVICES SECTION - Bloque de servicios
+// ============================================
+
+.services {
+  background: $color-accent;
+  padding: 40px 20px;
+  text-align: center;
+
+  // Elemento: container
+  &__container {
+    max-width: 800px;
+    margin: 0 auto;
+  }
+
+  // Elemento: description
+  &__description {
+    font-size: 18px;
+    color: $color-text-light;
+  }
+
+  // Elemento: heading
+  &__heading {
+    font-size: 40px;
+    margin: 20px 0;
+  }
+
+  // Elemento: button
+  &__button {
+    background: $color-primary;
+    border-color: $color-primary;
+    padding: 8px 18px;
+    font-size: 10px;
+    margin-bottom: 20px;
+    border-radius: 20px;
+
+    &:hover {
+      background: $color-secondary;
+    }
+  }
+}

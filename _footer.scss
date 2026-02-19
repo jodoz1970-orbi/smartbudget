@@ -1,0 +1,31 @@
+// ============================================
+// FOOTER - Bloque principal
+// ============================================
+
+.footer {
+  background-color: $color-primary;
+  text-align: center;
+  padding-top: 20px;
+
+  // Elemento: navbar
+  &__navbar {
+    background-color: $color-primary;
+    border: 0;
+    margin: 0;
+  }
+
+  // Elemento: button
+  &__button {
+    border-color: $color-secondary;
+    border-radius: 20px;
+
+    // Modificador: outline
+    &--outline {
+      border-color: $color-secondary;
+      
+      &:hover {
+        background: $color-secondary;
+      }
+    }
+  }
+}

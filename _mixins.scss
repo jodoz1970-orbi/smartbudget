@@ -1,0 +1,53 @@
+
+// Mixin para botones
+
+@mixin button-base {
+  padding: 8px 18px;
+  border-radius: 20px;
+  font-size: 10px;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+
+// Uso:
+
+.hero__button {
+  @include button-base;
+  background: $color-primary;
+  
+  &:hover {
+    background: $color-secondary;
+  }
+}
+
+
+// Breakpoints
+$breakpoint-tablet: 768px;
+$breakpoint-desktop: 1024px;
+
+@mixin tablet {
+  @media (min-width: $breakpoint-tablet) {
+    @content;
+  }
+}
+
+@mixin desktop {
+  @media (min-width: $breakpoint-desktop) {
+    @content;
+  }
+}
+
+// Uso:
+.columna {
+  width: 100%;
+  
+  @include tablet {
+    width: 50%;
+  }
+  
+  @include desktop {
+    width: 25%;
+  }
+}

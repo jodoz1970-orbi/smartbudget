@@ -1,0 +1,19 @@
+// Columnas responsivas
+.columna {
+  width: 100%;
+  
+  // Modificador: tablet
+  &--tablet {
+    @media (min-width: 768px) {
+      width: 50%;
+    }
+  }
+  
+  // Modificador: desktop
+  &--desktop {
+    @media (min-width: 1024px) {
+      width: 25%;
+    }
+  }
+}
+

@@ -1,0 +1,50 @@
+// ============================================
+// HERO/JUMBOTRON - Bloque principal
+// ============================================
+
+.hero {
+  background: white;
+  padding: 50px 20px;
+  text-align: center;
+  margin: 0;
+
+  // Elemento: heading
+  &__heading {
+    font-size: 60px;
+    margin-bottom: 20px;
+  }
+
+  // Elemento: subtitle
+  &__subtitle {
+    font-size: 20px;
+    margin-bottom: 30px;
+  }
+
+  // Elemento: image
+  &__image {
+    width: 300px;
+    height: 300px;
+  }
+
+  // Elemento: image-container
+  &__image-container {
+    text-align: right;
+    margin-bottom: 30px;
+    background-color: $color-accent;
+    display: inline-block;
+  }
+
+  // Elemento: button
+  &__button {
+    background: $color-primary;
+    border-color: $color-primary;
+    padding: 8px 18px;
+    font-size: 10px;
+    border-radius: 20px;
+
+    &:hover {
+      background: $color-secondary;
+    }
+  }
+}
+

@@ -1,0 +1,16 @@
+
+// ============================================
+// CONTAINER - Bloque de contenedor
+// ============================================
+.container {
+  background: white;
+  padding: 40px 5px;
+  text-align: center;
+
+  // Elemento: column
+  &__column {
+    border-left: $color-primary solid 2px;
+    border-right: $color-primary solid 1.5px;
+    margin: 50px;
+  }
+}
